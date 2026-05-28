@@ -1,0 +1,60 @@
+# =========================================================
+# Secrets — NEVER commit
+# =========================================================
+secret/
+*.json
+!africa_boundary.geojson
+!*.qmd
+!wca_admbnda_adm1_942026.json
+*.env
+*.pem
+*.key
+
+# =========================================================
+# Python virtual environment & build artefacts
+# =========================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+
+# =========================================================
+# Notebook checkpoints
+# =========================================================
+.ipynb_checkpoints/
+
+# =========================================================
+# Large generated artefacts (regeneratable from the notebook)
+# =========================================================
+data/patches/
+data/poverty_resnet18_rwi.pth
+data/rwi_interactive_map.html
+
+# =========================================================
+# Local temporary patch / helper scripts
+# =========================================================
+_fix_cell.py
+_add_part5.py
+_enhance_part4.py
+_use_africa_boundary.py
+_final_boundary_pass.py
+
+# =========================================================
+# Local-only application docs
+# =========================================================
+Idakwo_Victor_PersonalLetter_Chalmers.docx
+
+# =========================================================
+# OS / IDE
+# =========================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
